@@ -11,7 +11,7 @@
 <jsp:include page="header.jsp" />
 <section>
     <h2>매장별 매출액 등록</h2>
-    <form name="frm" method="post" action="in_action.jsp" onsubmit="return checkSales();">
+    <form name="frm" action="in_action.jsp" onsubmit="return checkSales();">
         <table border="1">
             <tr>
                 <td>매장 선택</td>

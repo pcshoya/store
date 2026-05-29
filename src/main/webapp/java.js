@@ -1,25 +1,25 @@
 function checkSales() {
-    if(document.frm.store_code.value.length == 0) {
+    if(document.frm.store_code.value == "") {
         alert("매장이 선택되지 않았습니다.");
         document.frm.store_code.focus();
         return false;
     }
-    else if(document.frm.first.value.length == 0) {
+    else if(document.frm.first.value == "") {
         alert("1분기 매출액이 입력되지 않았습니다!");
         document.frm.first.focus();
         return false;
     }
-    else if(document.frm.second.value.length == 0) {
+    else if(document.frm.second.value == "") {
         alert("2분기 매출액이 입력되지 않았습니다!");
         document.frm.second.focus();
         return false;
     }
-    else if(document.frm.third.value.length == 0) {
+    else if(document.frm.third.value == "") {
         alert("3분기 매출액이 입력되지 않았습니다!");
         document.frm.third.focus();
         return false;
     }
-    else if(document.frm.fourth.value.length == 0) {
+    else if(document.frm.fourth.value == "") {
         alert("4분기 매출액이 입력되지 않았습니다!");
         document.frm.fourth.focus();
         return false;
